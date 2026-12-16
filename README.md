@@ -1,4 +1,7 @@
-# devops-day1-lab
-Day 1 DevOps practice.
+## Release checklist
 
-This is my first commit.
+- Review
+
+- Test
+
+- Approve
