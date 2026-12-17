@@ -1,4 +1,4 @@
-name: Day 2 CI
+name: Day 2 CI LABS
 
 on:
   pull_request:
